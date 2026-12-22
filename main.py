@@ -18,10 +18,13 @@ import os
 # "anything with a schedule" (the twist: the one skill is apologizing),
 # made the leaves yellow before resigning so the yellowing is on record,
 # and closed with the appraisal verdict -- a PIP, not a bigger pot.
+# Revision 3: tightened to concrete "calendars", paired the evidence as
+# floods vs droughts (clearer than absences), and gave the leaves an HR
+# punchline -- they resigned without notice.
 LINE = (
-    "Exceeds expectations at apologizing, needs improvement at anything "
-    "with a schedule: guest-day floods, nine-day absences, hallway light "
-    "— three leaves yellowed and resigned. PIP, not a bigger pot."
+    "Exceeds expectations at apologizing, needs improvement at calendars: "
+    "guest-day floods, nine-day droughts, hallway light — three leaves "
+    "yellowed and resigned without notice. PIP, not a bigger pot."
 )
 
 
